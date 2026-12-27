@@ -1,5 +1,7 @@
 # Yearly
 
+Live website: https://dtrup00.github.io/yearlyPlanner/
+
 Yearly is a desktop-first personal planner. It keeps the following information in one place:
 
 - A 12-month calendar and events
